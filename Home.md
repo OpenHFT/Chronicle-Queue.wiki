@@ -1,4 +1,4 @@
-# Chronicle Queue Stores Every Message
+## # Chronicle Queue Stores Every Message
 
 ![](http://openhft.net/wp-content/uploads/2014/07/Chronicle-diagram_004_b.jpg)
 
