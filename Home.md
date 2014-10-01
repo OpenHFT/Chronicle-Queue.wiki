@@ -5,7 +5,9 @@
 Although chronicle queue currently does not support JMS, You could think of chronicle queue as a durable JMS Queue ( that stores every message ).
 
 [Chronicle FAQ](https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/FAQ.md)
+
 [Getting Started] (https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/HowItWorks.md#getting-started)
+
 [HowItWorks](https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/HowItWorks.md)
 
 [Java Chronicle support group](https://groups.google.com/forum/?hl=en-GB#!forum/java-chronicle)
