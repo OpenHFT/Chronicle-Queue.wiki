@@ -13,3 +13,5 @@ Although chronicle queue currently does not support JMS, You could think of chro
 [Java Chronicle support group](https://groups.google.com/forum/?hl=en-GB#!forum/java-chronicle)
 
 [Forum for those learning about OpenHFT](https://groups.google.com/forum/?hl=en-GB#!forum/open-hft)
+
+[Similarities to Enterprise Service Bus (ESB)] (https://github.com/OpenHFT/Chronicle-Queue/wiki/Chronicle-and-similarities-to-Enterprise-Service-Bus-(ESB))
