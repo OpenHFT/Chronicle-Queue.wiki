@@ -1,15 +1,15 @@
 The @Group annotation can be added to the interfaces you pass to :
 
-'''java
+``` java
 DataValueClasses.newDirectReference(<interface>)
 DataValueClasses.newDirectInstance(<interface>)
-'''
+```  
 
 The above methods create classes that implement the getter/setter methods of your interface.
 By default when these classes are serialized Chronicle will order the fields by field size ( smallest first ), however sometimes, especially when you add new fields, you may not want new small fields to be serialize up to the top of the message, when you add a new field, you may wish to preserve the existing order of your fields, you can do this by using the @Group annotation to each method. The serialization order of the fields are determined by adding @Group to the setX() method, If you wish you can have a number of different methods with the same value in @Group(<value>), Methods with the same value continue to be ordered by size ( smallest first).
 
 see test below
-'''java
+``` java
 
 import net.openhft.lang.io.ByteBufferBytes;
 import net.openhft.lang.io.IByteBufferBytes;
@@ -110,4 +110,4 @@ public class GroupTest {
 
     }
 }
-'''
+```
