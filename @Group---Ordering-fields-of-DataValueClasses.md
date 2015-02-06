@@ -8,6 +8,8 @@ DataValueClasses.newDirectInstance(<interface>)
 The above methods create classes that implement the getter/setter methods of your interface.
 By default when these classes are serialized, their fields will be ordered by field size ( smallest first ), however sometimes, especially when you add new fields, you may not want new small fields to be serialize towards the top, You may wish to preserve the existing order of your fields, you can do this by using the @Group annotation to each method. The serialization order of the fields are determined by adding @Group to the set<Filed>() method, If you wish you can have a number of different methods with the same value in @Group(<value>), Methods with the same value continue to be ordered by size ( smallest first).
 
+![](http://openhft.net/wp-content/uploads/2014/09/Chronicle-Queue-Group_01.jpg)
+
 see test below
 ``` java
 
