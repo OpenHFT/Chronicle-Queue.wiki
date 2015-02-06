@@ -1,3 +1,5 @@
+![](http://openhft.net/wp-content/uploads/2014/09/Chronicle-Queue-Group_01.jpg)
+
 The @Group annotation can be added to the interfaces you pass to :
 
 ``` java
