@@ -1,8 +1,10 @@
 ## Chronicle Queue Stores Every Message
 
-![](http://openhft.net/wp-content/uploads/2014/07/Chronicle-diagram_004_b.jpg)
+![](http://chronicle.software/wp-content/uploads/2014/07/Chronicle-diagram_005.jpg)
 
 Although chronicle queue currently does not support JMS, You could think of chronicle queue as a durable JMS Queue ( that stores every message ).
+
+[Product Page](http://chronicle.software/products/chronicle-queue/)
 
 [Chronicle Queue FAQ](https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/FAQ.adoc)
 
