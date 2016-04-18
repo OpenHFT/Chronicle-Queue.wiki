@@ -4,14 +4,17 @@
 
 Although chronicle queue currently does not support JMS, You could think of chronicle queue as a durable JMS Queue ( that stores every message ).
 
-[Chronicle FAQ](https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/FAQ.md)
+[Chronicle Queue FAQ](https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/FAQ.adoc)
 
-[Getting Started] (https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/HowItWorks.md#getting-started)
-
-[HowItWorks](https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/HowItWorks.md)
+[Getting Startedwith Queue v4] (https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/HowItWorks.md#getting-started)
 
 [Java Chronicle support group](https://groups.google.com/forum/?hl=en-GB#!forum/java-chronicle)
 
 [Forum for those learning about OpenHFT](https://groups.google.com/forum/?hl=en-GB#!forum/open-hft)
 
 [Similarities to Enterprise Service Bus (ESB)] (https://github.com/OpenHFT/Chronicle-Queue/wiki/Chronicle-and-similarities-to-Enterprise-Service-Bus-(ESB))
+
+## needs to be updated for v4
+
+[HowItWorks](https://github.com/OpenHFT/Chronicle-Queue/blob/master/docs/HowItWorks.md)
+
